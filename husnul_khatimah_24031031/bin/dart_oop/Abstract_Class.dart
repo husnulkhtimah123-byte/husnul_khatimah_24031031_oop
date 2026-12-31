@@ -1,6 +1,9 @@
-import 'Abstract.dart';
-void main(){
-  // ignore: unused_local_variable
-  var city =City("Banjarmasin");
- // var location = Location();
+abstract class Location{
+  String?name;
+}
+
+class City extends Location{
+  City(String name){
+    this.name=name;
+  }
 }

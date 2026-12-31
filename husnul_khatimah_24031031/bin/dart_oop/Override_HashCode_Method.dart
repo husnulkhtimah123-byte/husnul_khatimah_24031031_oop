@@ -4,7 +4,6 @@ class Category {
 
   Category(this.id, this.name);
 
-  @override
   int get hashCode {
     var result = id.hashCode;
     result += name.hashCode;

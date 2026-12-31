@@ -12,9 +12,6 @@ class Person {
   // Named constructor khusus mengisi address
   Person.withAddress(this.address);
 
-  void tampilkanInfo() {
-    print('Name: $name, Address: $address, Country: $country');
-  }
 }
 
 void main() {
@@ -22,7 +19,5 @@ void main() {
   var person2 = Person.withAddress("Banjarmasin");
   var person3 = Person("Husnul", "kandangan");
 
-  person.tampilkanInfo();  // Name: Husnul Khatimah, Address: null, Country: Indonesia
-  person2.tampilkanInfo(); // Name: Guest, Address: Banjarmasin, Country: Indonesia
-  person3.tampilkanInfo(); // Name: Husnul, Address: kandangan, Country: Indonesia
+
 }

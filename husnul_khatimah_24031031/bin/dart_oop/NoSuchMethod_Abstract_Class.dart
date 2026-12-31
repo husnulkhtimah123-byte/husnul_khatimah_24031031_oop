@@ -23,9 +23,7 @@ class Repository extends CategoryRepository {
 }
 
 void main() {
-  CategoryRepository categoryRepository =
-      Repository("category");
-
+  CategoryRepository categoryRepository =Repository("category");
   categoryRepository.id("12345");
   categoryRepository.name("Laptop");
 }

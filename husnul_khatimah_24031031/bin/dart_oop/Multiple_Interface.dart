@@ -13,18 +13,14 @@ abstract class HasBrand {
 }
 
 class Avanza implements Car, HasBrand {
-  @override
   String name = "Avanza";
 
-  @override
   String getBrand() => "Toyota";
 
-  @override
   void drive() {
     print("Drive Avanza");
   }
 
-  @override
   int getTire() {
     return 4;
   }

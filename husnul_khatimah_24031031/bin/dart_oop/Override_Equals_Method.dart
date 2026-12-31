@@ -4,7 +4,6 @@ class Category {
 
   Category(this.id, this.name);
 
-  @override
   bool operator ==(Object other) {
     if (other is Category) {
       if (id != other.id) return false;

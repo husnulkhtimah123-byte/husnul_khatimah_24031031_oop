@@ -7,10 +7,11 @@ class Person {
   Person(this.name, this.address);
 
   // Redirecting Named Constructor
-  Person.withName(String name) : this(name, null);
+  Person.withName(String name) : this(name, "");
 
-  Person.withAddress(String address)
-      : this("Guest", address);
+  Person.withAddress(String address): this("", address);
+
+  Person.fromBanjarmasin(): this.withAddress("Banjarmasin");
 }
 
 void main() {

@@ -7,7 +7,7 @@ User? createUser(){
   return null;
 }
 void main(){
-  var user=createUser()
+   User? user=createUser()
     ?..username="husnul"
     ..name="Husnul Khatimah"
     ..email="husnulkhtimah123@gmail.com";

@@ -9,7 +9,7 @@ class Validation {
       throw ValidationException("Username is blank");
     } else if (password == "") {
       throw ValidationException("Password is blank");
-    } else if (username != "cipa" || password != "cipa") {
+    } else if (username != "husnul" || password != "husnul") {
       throw Exception("Login failed");
     }
   }
@@ -17,7 +17,7 @@ class Validation {
 
 void main() {
   try {
-    Validation.validate("cipa", "salah");
+    Validation.validate("husnul", "salah");
   } on ValidationException catch (exception, stackTrace) {
     print("Validation Error: ${exception.message}");
     print("Stack Trace: $stackTrace");

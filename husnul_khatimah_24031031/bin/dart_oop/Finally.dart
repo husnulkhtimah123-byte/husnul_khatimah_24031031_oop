@@ -18,7 +18,7 @@ class Validation {
 
 void main() {
   try {
-    Validation.validate("eko", "salah");
+    Validation.validate("Husnul", "salah");
   } on ValidationException catch (exception) {
     print("Error : ${exception.message}");
   } on Exception catch (exception) {

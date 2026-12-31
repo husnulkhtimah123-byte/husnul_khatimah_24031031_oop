@@ -1,33 +1,35 @@
-// Kode : Type Check & Casts
 class Employee {
-  String? name;
+  String name;
 
   Employee(this.name);
 }
 
-class Manager extends Employee {
-  Manager(super.name);
+class VicePresident extends Employee {
+  VicePresident(String name) : super(name);
 }
 
-class VicePresident extends Manager {
-  VicePresident(super.name);
+class Manager extends Employee {
+  Manager(String name) : super(name);
 }
 
 void sayHello(Employee employee) {
   if (employee is VicePresident) {
-    print('Hello Vice President ${employee.name}');
+    VicePresident vicePresident = employee as VicePresident;
+    print('Hello Vice President ${vicePresident.name}');
   } else if (employee is Manager) {
-    print('Hello Manager ${employee.name}');
+    Manager manager = employee as Manager;
+    print('Hello Manager ${manager.name}');
   } else {
     print('Hello ${employee.name}');
   }
 }
 
 void main() {
-  sayHello(Employee('Husnul khatimah'));
-  sayHello(Manager('Husnul'));
+  Employee employee = Employee('Husnul');
+  Employee vicePresident = VicePresident('Onara');
+  Employee manager = Manager('Mira');
 
-  // Casting dari Object ke VicePresident
-  Object data = VicePresident('Husnul');
-  sayHello(data as VicePresident);
+  sayHello(employee);
+  sayHello(vicePresident);
+  sayHello(manager);
 }

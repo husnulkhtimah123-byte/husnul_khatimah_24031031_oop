@@ -1,3 +1,4 @@
+//inheritance
 class Employee {
   String name;
 
@@ -24,22 +25,22 @@ class VicePresident extends Manager {
 void sayHello(Employee employee) {
   print('Hello ${employee.name}');
 }
-
+// Polymorphism
 void main() {
-  // Polymorphism pada variabel
-  Employee employee = Employee("Eko");
+  
+  Employee employee = Employee("Husnul");
   print(employee);
 
-  employee = Manager("Eko");
+  employee = Manager("Husnul");
   print(employee);
 
-  employee = VicePresident("Eko");
+  employee = VicePresident("Husnul");
   print(employee);
 
   print('---');
 
   // Method Polymorphism
-  sayHello(Employee("Eko"));
-  sayHello(Manager("Eko"));
-  sayHello(VicePresident("Eko"));
+  sayHello(Employee("Husnul"));
+  sayHello(Manager("Husnul"));
+  sayHello(VicePresident("Husnul"));
 }

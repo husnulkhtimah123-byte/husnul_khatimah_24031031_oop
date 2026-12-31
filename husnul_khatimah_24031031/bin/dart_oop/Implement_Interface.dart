@@ -1,3 +1,4 @@
+//Membuat Class
 class Car {
   String name = "";
 
@@ -7,7 +8,7 @@ class Car {
     return 0;
   }
 }
-
+//Implement Interface
 class Avanza implements Car {
   @override
   String name = "Avanza";
